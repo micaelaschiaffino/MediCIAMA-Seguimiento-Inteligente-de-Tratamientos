@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="MediCIAMA – Organizá tu tratamiento crónico y solicitá la renovación de tus recetas de forma segura, clara y ordenada. CIAMA Digital.">
+  <meta name="theme-color" content="#0F3D73">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>MediCIAMA – CIAMA Digital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     PANTALLA DE BIENVENIDA v1.3
+============================================================ -->
+<div id="welcome-screen" class="welcome-screen" aria-labelledby="welcome-title">
+
+  <!-- Nav brand superior -->
+  <header class="wlc-topbar" role="banner">
+    <div class="wlc-topbar-inner">
+      <!-- Logo CIAMA institucional -->
+      <div class="wlc-brand" role="img" aria-label="CIAMA Digital">
+        <img src="assets/logo-ciama.png" alt="CIAMA"
+             class="wlc-logo-img"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="wlc-logo-fallback" style="display:none" aria-hidden="true">CIAMA</span>
+      </div>
+      <!-- Logotipo MediCIAMA (SVG submarca) -->
+      <div class="wlc-mediciama-brand" aria-label="MediCIAMA by CIAMA Digital">
+        <svg class="wlc-mediciama-svg" viewBox="0 0 172 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- ícono: arco de progreso médico -->
+          <circle cx="19" cy="19" r="14" stroke="#1B5EA8" stroke-width="2.5" stroke-dasharray="70 18" stroke-linecap="round"/>
+          <circle cx="19" cy="5.3" r="3.8" fill="#1A8A62"/>
+          <!-- cruz médica minimalista -->
+          <rect x="16.5" y="17" width="5" height="1.6" rx="0.8" fill="#1B5EA8"/>
+          <rect x="18.2" y="15.3" width="1.6" height="5" rx="0.8" fill="#1B5EA8"/>
+          <!-- wordmark -->
+          <text x="40" y="23" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="800" letter-spacing="-0.4" fill="#1B5EA8">Medi</text>
+          <text x="80" y="23" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="800" letter-spacing="-0.4" fill="#1A8A62">CIAMA</text>
+          <!-- caption -->
+          <text x="40" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#718096" letter-spacing="0.2">by CIAMA Digital</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cuerpo principal: 2 columnas en escritorio, 1 en móvil -->
+  <main class="wlc-body">
+    <div class="wlc-grid">
+
+      <!-- ═ Columna izquierda: mockup del teléfono ═ -->
+      <div class="wlc-phone-col" aria-hidden="true">
+        <div class="wlc-phone-wrap">
+          <!-- Marco del teléfono -->
+          <div class="wlc-phone">
+            <div class="wlc-phone-notch"></div>
+            <div class="wlc-phone-screen">
+
+              <!-- Header simulado de la app -->
+              <div class="wlc-sim-header">
+                <img src="assets/logo-ciama.png" alt="" class="wlc-sim-logo"
+                     onerror="this.style.display='none'">
+                <span class="wlc-sim-appname">MediCIAMA</span>
+              </div>
+
+              <!-- Panel de Tratamiento simulado -->
+              <div class="wlc-sim-content">
+
+                <!-- Título del panel -->
+                <div class="wlc-sim-panel-title">Panel de Tratamiento</div>
+
+                <!-- Último control -->
+                <div class="wlc-sim-ctrl">⏱ Último control: hoy, 09:15</div>
+
+                <!-- Estado general verde -->
+                <div class="wlc-sim-estado wlc-sim-estado--green">
+                  <span class="wlc-sim-estado-emoji">🟢</span>
+                  <div>
+                    <div class="wlc-sim-estado-titulo">Todo bajo control</div>
+                    <div class="wlc-sim-estado-desc">Tu medicación tiene +30 días de stock.</div>
+                  </div>
+                </div>
+
+                <!-- Próximo recordatorio -->
+                <div class="wlc-sim-reminder">
+                  <span>📅 Próximo recordatorio estimado:</span>
+                  <strong>15 ago 2025</strong>
+                </div>
+
+                <!-- Medicaciones activas -->
+                <div class="wlc-sim-section-title">💊 Medicaciones activas</div>
+                <div class="wlc-sim-med wlc-sim-med--green">
+                  <div class="wlc-sim-med-name">Losartán 50 mg</div>
+                  <div class="wlc-sim-med-badge">🟢 45 días</div>
+                </div>
+                <div class="wlc-sim-med wlc-sim-med--yellow">
+                  <div class="wlc-sim-med-name">Levotiroxina 100 mcg</div>
+                  <div class="wlc-sim-med-badge">🟡 22 días</div>
+                </div>
+                <div class="wlc-sim-med wlc-sim-med--green">
+                  <div class="wlc-sim-med-name">Enalapril 10 mg</div>
+                  <div class="wlc-sim-med-badge">🟢 38 días</div>
+                </div>
+
+              </div>
+
+              <!-- Nav simulada -->
+              <div class="wlc-sim-nav">
+                <div class="wlc-sim-nav-item wlc-sim-nav-active">
+                  <span>🏠</span><span>Inicio</span>
+                </div>
+                <div class="wlc-sim-nav-item">
+                  <span>💊</span><span>Tratamiento</span>
+                </div>
+                <div class="wlc-sim-nav-item">
+                  <span>👤</span><span>Perfil</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <!-- Sombra del teléfono -->
+          <div class="wlc-phone-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- ═ Columna derecha: contenido de bienvenida ═ -->
+      <div class="wlc-content-col">
+
+        <!-- Título y subtítulo -->
+        <div class="wlc-hero">
+          <h1 id="welcome-title" class="wlc-hero-title">Bienvenido a<br>MediCIAMA</h1>
+          <p class="wlc-hero-subtitle">Tu tratamiento, dinámicamente controlado.</p>
+          <p class="wlc-hero-desc">
+            MediCIAMA te ayuda a organizar tu medicación habitual, controlar
+            la continuidad del tratamiento y solicitar tus recetas en el momento
+            adecuado para evitar interrupciones.
+          </p>
+        </div>
+
+        <!-- Tarjetas de beneficios -->
+        <div class="wlc-benefits" role="list" aria-label="Beneficios de MediCIAMA">
+          <div class="wlc-benefit-card" role="listitem">
+            <span class="wlc-benefit-icon" aria-hidden="true">📅</span>
+            <div>
+              <p class="wlc-benefit-title">Organizá</p>
+              <p class="wlc-benefit-desc">Registrá tu medicación habitual y mantenéla siempre actualizada.</p>
+            </div>
+          </div>
+          <div class="wlc-benefit-card" role="listitem">
+            <span class="wlc-benefit-icon" aria-hidden="true">💊</span>
+            <div>
+              <p class="wlc-benefit-title">Controlá</p>
+              <p class="wlc-benefit-desc">Seguimiento inteligente de la continuidad de tu tratamiento.</p>
+            </div>
+          </div>
+          <div class="wlc-benefit-card" role="listitem">
+            <span class="wlc-benefit-icon" aria-hidden="true">🔔</span>
+            <div>
+              <p class="wlc-benefit-title">Recordá</p>
+              <p class="wlc-benefit-desc">MediCIAMA calcula automáticamente cuándo corresponde solicitar una nueva receta.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta de privacidad -->
+        <div class="wlc-privacy-card" role="group" aria-labelledby="privacy-title">
+          <div class="wlc-privacy-header">
+            <span class="wlc-privacy-lock" aria-hidden="true">🔒</span>
+            <p id="privacy-title" class="wlc-privacy-title">Tu privacidad es importante</p>
+          </div>
+          <p class="wlc-privacy-text">
+            Toda la información permanece almacenada únicamente en este dispositivo.
+            Nunca será compartida sin tu autorización.
+          </p>
+
+          <!-- Consentimiento: IDs y lógica intactos -->
+          <label class="wlc-consent-label" for="consent-privacy">
+            <input type="checkbox" id="consent-privacy" class="wlc-consent-checkbox">
+            <span class="wlc-consent-text">
+              Comprendo que esta aplicación guarda la información
+              <strong>exclusivamente en este dispositivo</strong>
+              y que no debo utilizarla en una computadora o teléfono compartido
+              si deseo preservar mi privacidad.
+            </span>
+          </label>
+        </div>
+
+        <!-- Botón principal (ID y aria intactos) -->
+        <button id="btn-comenzar"
+                class="wlc-btn-comenzar btn-full"
+                disabled aria-disabled="true"
+                aria-describedby="consent-hint-text">
+          Comenzar
+        </button>
+        <p id="consent-hint-text" class="wlc-consent-hint" aria-live="polite">
+          Marcá la casilla para continuar
+        </p>
+
+      </div>
+      <!-- fin .wlc-content-col -->
+
+    </div>
+    <!-- fin .wlc-grid -->
+  </main>
+
+  <!-- Pie institucional -->
+  <footer class="wlc-footer" role="contentinfo">
+    <div class="wlc-footer-inner">
+      <p class="wlc-footer-privacy">🔐 Tus datos permanecen protegidos en este dispositivo.</p>
+      <p class="wlc-footer-help">
+        💬 ¿Necessás ayuda?
+        <span>Contactá al equipo de CIAMA.</span>
+      </p>
+    </div>
+  </footer>
+
+</div>
+
+
+<!-- ============================================================
+     APLICACIÓN PRINCIPAL
+============================================================ -->
+<div id="app" class="app hidden" aria-hidden="true">
+
+  <!-- Encabezado -->
+  <header class="app-header" role="banner">
+    <div class="header-inner">
+      <!-- Logo CIAMA -->
+      <div class="header-logo-wrap" role="img" aria-label="CIAMA Digital">
+        <img src="assets/logo-ciama.png" alt="CIAMA Digital" class="header-logo-img"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="header-logo-fallback" style="display:none" aria-hidden="true">CIAMA</span>
+      </div>
+      <!-- Logotipo MediCIAMA sobre fondo azul -->
+      <div class="header-mediciama-brand" aria-label="MediCIAMA">
+        <svg class="header-mediciama-svg" viewBox="0 0 148 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- ícono arco -->
+          <circle cx="14" cy="14" r="10" stroke="rgba(255,255,255,0.75)" stroke-width="2" stroke-dasharray="50 14" stroke-linecap="round"/>
+          <circle cx="14" cy="4.4" r="2.8" fill="#4ADE80"/>
+          <!-- cruz -->
+          <rect x="12.2" y="12.5" width="3.6" height="1.2" rx="0.6" fill="#fff"/>
+          <rect x="13.4" y="11.3" width="1.2" height="3.6" rx="0.6" fill="#fff"/>
+          <!-- wordmark blanco sobre azul -->
+          <text x="30" y="17" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="800" letter-spacing="-0.3" fill="#fff">Medi</text>
+          <text x="62" y="17" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="800" letter-spacing="-0.3" fill="#4ADE80">CIAMA</text>
+          <!-- tagline -->
+          <text x="30" y="26" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="7" fill="rgba(255,255,255,0.55)" letter-spacing="0.3">CIAMA Digital</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Aviso clínico permanente -->
+  <div class="clinical-disclaimer" role="note">
+    <details class="disclaimer-details" id="disclaimer-details">
+      <summary class="disclaimer-summary">
+        <span class="disclaimer-icon" aria-hidden="true">⚕</span>
+        <span>Aviso clínico importante</span>
+        <span class="disclaimer-toggle" aria-hidden="true">▾ Leer</span>
+      </summary>
+      <div class="disclaimer-content">
+        <p><strong>MediCIAMA</strong> organiza información y permite preparar solicitudes de receta. No emite recetas, no garantiza renovación automática y no reemplaza la consulta médica.</p>
+        <p><strong>Si te queda medicación para menos de 48 horas, comunicarte directamente con CIAMA.</strong> En caso de emergencia, concurrí al servicio de emergencias.</p>
+      </div>
+    </details>
+  </div>
+
+  <main class="app-content" id="app-content" role="main">
+
+    <!-- ══════════════════════════════════════
+         PESTAÑA: INICIO — Panel de Tratamiento
+    ══════════════════════════════════════ -->
+    <section id="tab-home" class="tab-content active"
+             role="tabpanel" aria-labelledby="nav-home" aria-label="Panel de Tratamiento">
+
+      <!-- ── Encabezado del panel ── -->
+      <div class="panel-header">
+        <h1 class="panel-title">Panel de Tratamiento</h1>
+        <p class="panel-subtitle">Tu tratamiento, dinámicamente controlado.</p>
+        <p class="panel-description">
+          MediCIAMA analiza tu medicación y te avisa antes de que se termine
+          para que nunca interrumpas tu tratamiento.
+        </p>
+        <!-- Motor de Seguimiento: último recálculo automático -->
+        <div id="panel-ultimo-control" class="panel-ultimo-control hidden"
+             aria-live="polite" aria-label="Último control del tratamiento">
+          <!-- JS -->
+        </div>
+      </div>
+
+      <!-- ── Advertencia de datos viejos ── -->
+      <div id="home-data-warning" class="data-age-warning hidden" role="alert"><!-- JS --></div>
+
+      <!-- ── Estado sin datos: onboarding ── -->
+      <div id="home-onboarding" class="hidden">
+        <div class="onboarding-steps">
+          <h2 class="section-title" style="margin-bottom:16px">Primeros pasos</h2>
+
+          <div class="onboarding-step" id="onboard-step-1">
+            <div class="step-number" aria-hidden="true">1</div>
+            <div class="step-body">
+              <p class="step-title">Completá tu perfil de paciente</p>
+              <p class="step-desc">Tus datos se incluirán en cada solicitud de receta.</p>
+              <button class="btn-sm btn-secondary" id="btn-go-patient">
+                Ir a Mi perfil →
+              </button>
+            </div>
+          </div>
+
+          <div class="onboarding-step" id="onboard-step-2">
+            <div class="step-number" aria-hidden="true">2</div>
+            <div class="step-body">
+              <p class="step-title">Registrá tu medicación habitual</p>
+              <p class="step-desc">Agregá cada medicamento con su dosis, frecuencia y stock disponible.</p>
+              <button class="btn-sm btn-secondary" id="btn-go-treatment">
+                Ir a Mi tratamiento →
+              </button>
+            </div>
+          </div>
+
+          <div class="onboarding-step onboarding-step-disabled" id="onboard-step-3">
+            <div class="step-number step-number-future" aria-hidden="true">3</div>
+            <div class="step-body">
+              <p class="step-title">Solicitá la renovación cuando sea el momento</p>
+              <p class="step-desc">La app te avisará cuándo es conveniente pedir la receta.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Panel con datos ── -->
+      <div id="home-dashboard">
+
+        <!-- Estado General (semáforo global) -->
+        <div id="panel-estado-general" class="hidden" aria-live="polite"><!-- JS --></div>
+
+        <!-- Próximo recordatorio (visible solo cuando no hay urgencia) -->
+        <div id="panel-proximo-recordatorio" class="panel-proximo-recordatorio hidden"
+             aria-live="polite">
+          <!-- JS -->
+        </div>
+
+        <!-- Aviso urgente (≤7 días o recordatorio alcanzado) -->
+        <div id="panel-aviso-urgente" class="panel-aviso-urgente hidden" role="alert" aria-live="assertive">
+          <div class="panel-aviso-icon" aria-hidden="true">🔴</div>
+          <div class="panel-aviso-body">
+            <p class="panel-aviso-title">Es momento de solicitar tus recetas</p>
+            <p class="panel-aviso-text">Uno o más medicamentos tienen 7 días o menos de stock o se alcanzó la fecha de recordatorio. Iniciá la solicitud ahora para no interrumpir tu tratamiento.</p>
+          </div>
+        </div>
+
+        <!-- Botón principal de solicitud (visible solo cuando hay urgencia) -->
+        <div id="home-solicitud-cta" class="home-solicitud-cta hidden">
+          <button class="btn-solicitar-todas btn-full" id="btn-solicitar-home">
+            📋 Solicitar todas mis recetas
+          </button>
+        </div>
+
+        <!-- Lista completa de medicamentos del panel -->
+        <div class="home-section" id="home-meds-section">
+          <div class="section-header">
+            <h2 class="section-title">Tus medicamentos</h2>
+            <button class="btn-link" id="btn-ver-todo">Gestionar</button>
+          </div>
+          <div id="home-meds-preview" class="meds-list" aria-label="Medicamentos registrados"><!-- JS --></div>
+        </div>
+
+        <!-- Leyenda institucional -->
+        <footer class="panel-disclaimer" role="note">
+          <span aria-hidden="true">⚕</span>
+          <p>MediCIAMA es una herramienta de apoyo para el seguimiento de tratamientos crónicos. Las fechas de finalización y recordatorio son estimadas y se calculan a partir de la información ingresada por el paciente. Ante cualquier duda o modificación del tratamiento, consultá a tu médico tratante.</p>
+        </footer>
+
+      </div>
+
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         PESTAÑA: MI TRATAMIENTO
+    ══════════════════════════════════════ -->
+    <section id="tab-treatment" class="tab-content"
+             role="tabpanel" aria-labelledby="nav-treatment" aria-label="Mi tratamiento">
+
+      <div class="tab-header">
+        <h1 class="tab-title">Mi tratamiento habitual</h1>
+        <p class="tab-subtitle">Mantener tu medicación organizada también forma parte de cuidarte.</p>
+      </div>
+
+      <button class="btn-secondary-green btn-full" id="btn-add-med-treatment">
+        + Agregar medicamento
+      </button>
+
+      <div id="treatment-meds-list" class="meds-list" role="list"
+           style="margin-top:16px" aria-label="Lista de medicamentos"><!-- JS --></div>
+
+      <!-- Estado vacío -->
+      <div id="treatment-empty-state" class="empty-state" aria-live="polite">
+        <div class="empty-state-icon" aria-hidden="true">💊</div>
+        <h2 class="empty-state-title">Todavía no hay medicamentos</h2>
+        <p class="empty-state-text">
+          Agregá tu primer medicamento para comenzar a organizar tu tratamiento habitual.
+          <br><br>
+          Necesitarás conocer el nombre, la dosis, la frecuencia y el stock disponible.
+        </p>
+      </div>
+
+      <!-- Guardado en localStorage -->
+      <div id="treatment-storage-section" class="storage-section hidden">
+        <p class="storage-info-text">
+          🔒 La medicación se guardará únicamente en este dispositivo.
+          CIAMA no recibirá la información hasta que decidas enviar una solicitud.
+        </p>
+        <button class="btn-primary btn-full" id="btn-save-treatment">
+          Guardar mi tratamiento en este dispositivo
+        </button>
+        <div style="margin-top:8px">
+          <button class="btn-ghost btn-full" id="btn-no-save-treatment">
+            Continuar sin guardar
+          </button>
+        </div>
+      </div>
+
+      <!-- Estado de guardado -->
+      <div id="treatment-saved-status" class="storage-status hidden" role="status">
+        <span aria-hidden="true">✓</span>
+        <span id="treatment-saved-status-text">Tratamiento guardado en este dispositivo</span>
+      </div>
+
+      <!-- ── CTA de solicitud ── -->
+      <div id="solicitud-section" class="solicitud-section hidden" role="region" aria-label="Solicitar renovación de receta">
+        <div class="solicitud-divider">
+          <span>¿Necesitás renovar una receta?</span>
+        </div>
+        <div class="solicitud-card">
+          <div class="solicitud-card-body">
+            <div class="solicitud-card-icon" aria-hidden="true">📋</div>
+            <div class="solicitud-card-text">
+              <p class="solicitud-card-title">Preparar solicitud de receta</p>
+              <p class="solicitud-card-desc">
+                Seleccioná los medicamentos a renovar, revisá el resumen y envialo al equipo de CIAMA por WhatsApp.
+              </p>
+            </div>
+          </div>
+          <button class="btn-primary btn-full" id="btn-iniciar-solicitud">
+            📋 Iniciar solicitud de receta
+          </button>
+          <p class="solicitud-wa-note">
+            <span aria-hidden="true">📲</span>
+            WhatsApp CIAMA &nbsp;·&nbsp; +54 9 3329 52-4932
+          </p>
+          <p class="solicitud-hours">
+            <span aria-hidden="true">🕘</span>
+            Horario administrativo: lunes a viernes, 9:00 – 12:00 h
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         PESTAÑA: MI PERFIL
+    ══════════════════════════════════════ -->
+    <section id="tab-patient" class="tab-content"
+             role="tabpanel" aria-labelledby="nav-patient" aria-label="Mis datos">
+
+      <div class="tab-header">
+        <h1 class="tab-title">Mis datos</h1>
+        <p class="tab-subtitle">Esta información se incluirá en tu solicitud de receta.</p>
+      </div>
+
+      <form id="patient-form" novalidate>
+
+        <p class="required-note">* Campos obligatorios</p>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Datos personales</legend>
+
+          <div class="form-row">
+            <div class="form-group form-group-grow">
+              <label class="form-label" for="p-nombre">
+                Nombre <span class="required-indicator" aria-label="obligatorio">*</span>
+              </label>
+              <input type="text" id="p-nombre" name="nombre" class="form-input"
+                     autocomplete="given-name" placeholder="Tu nombre">
+              <span class="field-error" id="err-p-nombre" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group form-group-grow">
+              <label class="form-label" for="p-apellido">
+                Apellido <span class="required-indicator" aria-label="obligatorio">*</span>
+              </label>
+              <input type="text" id="p-apellido" name="apellido" class="form-input"
+                     autocomplete="family-name" placeholder="Tu apellido">
+              <span class="field-error" id="err-p-apellido" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group form-group-fixed">
+              <label class="form-label" for="p-edad">
+                Edad <span class="required-indicator" aria-label="obligatorio">*</span>
+              </label>
+              <input type="number" id="p-edad" name="edad" class="form-input"
+                     min="18" max="110" inputmode="numeric" placeholder="Años">
+              <span class="field-error" id="err-p-edad" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group form-group-grow">
+              <label class="form-label" for="p-dni">
+                DNI <span class="required-indicator" aria-label="obligatorio">*</span>
+              </label>
+              <input type="text" id="p-dni" name="dni" class="form-input"
+                     inputmode="numeric" maxlength="9" placeholder="Sin puntos ni espacios"
+                     autocomplete="off">
+              <span class="field-helper">Solo números, 6 a 9 dígitos.</span>
+              <span class="field-error" id="err-p-dni" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="p-telefono">
+              Teléfono de contacto <span class="required-indicator" aria-label="obligatorio">*</span>
+            </label>
+            <input type="tel" id="p-telefono" name="telefono" class="form-input"
+                   inputmode="tel" autocomplete="tel" placeholder="Tu número de celular o teléfono">
+            <span class="field-error" id="err-p-telefono" role="alert" aria-live="polite"></span>
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Cobertura médica</legend>
+
+          <div class="form-group">
+            <label class="form-label" for="p-obra-social">
+              Obra social o prepaga <span class="required-indicator" aria-label="obligatorio">*</span>
+            </label>
+            <input type="text" id="p-obra-social" name="obraSocial" class="form-input"
+                   list="obras-sociales-list" autocomplete="off"
+                   placeholder="Escribí o seleccioná tu cobertura">
+            <datalist id="obras-sociales-list"><!-- JS --></datalist>
+            <span class="field-error" id="err-p-obra-social" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="p-afiliado">
+              Número de afiliado <span class="required-indicator" aria-label="obligatorio">*</span>
+            </label>
+            <input type="text" id="p-afiliado" name="nroAfiliado" class="form-input"
+                   inputmode="text" placeholder="Número en tu credencial" autocomplete="off">
+            <span class="field-error" id="err-p-afiliado" role="alert" aria-live="polite"></span>
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Médico de referencia en CIAMA</legend>
+
+          <div class="form-group">
+            <label class="form-label" for="p-profesional">
+              ¿Qué profesional controla habitualmente esta medicación?
+              <span class="required-indicator" aria-label="obligatorio">*</span>
+            </label>
+            <select id="p-profesional" name="profesionalCIAMA" class="form-select">
+              <option value="">Seleccioná un profesional…</option>
+            </select>
+            <span class="field-error" id="err-p-profesional" role="alert" aria-live="polite"></span>
+
+            <div id="professional-card" class="professional-card hidden" aria-live="polite"><!-- JS --></div>
+
+            <div id="otro-profesional-group" class="form-group-nested hidden">
+              <label class="form-label" for="p-profesional-otro">
+                Nombre del profesional <span class="required-indicator" aria-label="obligatorio">*</span>
+              </label>
+              <input type="text" id="p-profesional-otro" name="profesionalOtro" class="form-input"
+                     placeholder="Nombre y apellido">
+              <span class="field-error" id="err-p-profesional-otro" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Datos adicionales</legend>
+
+          <div class="form-group">
+            <label class="form-label" for="p-receta-anterior">
+              Número de última receta electrónica
+            </label>
+            <input type="text" id="p-receta-anterior" name="nroRecetaAnterior" class="form-input"
+                   placeholder="Opcional" autocomplete="off">
+            <span class="field-helper">Si lo conocés, incluirlo facilita la revisión.</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="p-observaciones">
+              Observaciones generales
+            </label>
+            <textarea id="p-observaciones" name="observacionesGenerales" class="form-textarea"
+                      rows="3" placeholder="Información adicional para el equipo de CIAMA (opcional)"></textarea>
+          </div>
+
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary btn-full" id="btn-save-patient">
+            Guardar mis datos
+          </button>
+        </div>
+
+        <div id="patient-saved-notice" class="saved-notice hidden" role="status" aria-live="polite">
+          ✓ Datos guardados en este dispositivo
+        </div>
+
+      </form>
+
+      <!-- Privacidad y borrado -->
+      <div class="danger-zone" role="region" aria-labelledby="dz-title">
+        <h2 id="dz-title" class="danger-zone-title">🔒 Privacidad y datos</h2>
+        <p class="danger-zone-text">
+          Todos los datos están guardados únicamente en este dispositivo.
+          Para eliminarlos completamente, presioná el botón a continuación. Esta acción no puede deshacerse.
+        </p>
+        <button class="btn-danger btn-full" id="btn-delete-all">
+          Borrar todos mis datos
+        </button>
+        <p class="danger-zone-hint">
+          También podés eliminar los datos borrando el historial del navegador o los datos del sitio desde la configuración de tu dispositivo.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Navegación inferior -->
+  <nav class="bottom-nav" role="tablist" aria-label="Navegación principal">
+    <button class="nav-tab active" id="nav-home" data-tab="home"
+            role="tab" aria-selected="true" aria-controls="tab-home">
+      <span class="nav-tab-icon" aria-hidden="true">🏠</span>
+      <span class="nav-tab-label">Inicio</span>
+    </button>
+    <button class="nav-tab" id="nav-treatment" data-tab="treatment"
+            role="tab" aria-selected="false" aria-controls="tab-treatment">
+      <span class="nav-tab-icon" aria-hidden="true">💊</span>
+      <span class="nav-tab-label">Tratamiento</span>
+    </button>
+    <button class="nav-tab" id="nav-patient" data-tab="patient"
+            role="tab" aria-selected="false" aria-controls="tab-patient">
+      <span class="nav-tab-icon" aria-hidden="true">👤</span>
+      <span class="nav-tab-label">Mi perfil</span>
+    </button>
+  </nav>
+
+</div>
+
+
+<!-- ============================================================
+     OVERLAY: FORMULARIO DE MEDICAMENTO
+============================================================ -->
+<div id="med-form-overlay" class="screen-overlay hidden"
+     role="dialog" aria-modal="true" aria-labelledby="med-form-title">
+
+  <div class="overlay-header">
+    <button class="btn-back" id="btn-back-med-form" aria-label="Volver sin guardar">←</button>
+    <h1 class="overlay-title" id="med-form-title">Agregar medicamento</h1>
+    <div style="width:44px"></div><!-- spacer para centrar título -->
+  </div>
+
+  <div class="overlay-content" id="overlay-scroll-content">
+    <form id="med-form" novalidate>
+
+      <p class="required-note">* Campos obligatorios</p>
+
+      <!-- ── SECCIÓN 1: Identificación ── -->
+      <fieldset class="form-fieldset">
+        <legend class="form-legend">Identificación</legend>
+
+        <div class="form-group">
+          <label class="form-label" for="m-nombre-generico">
+            Nombre genérico <span class="required-indicator">*</span>
+          </label>
+          <input type="text" id="m-nombre-generico" name="nombreGenerico" class="form-input"
+                 placeholder="Ej.: metformina, enalapril, atorvastatina…" autocomplete="off"
+                 autocapitalize="none">
+          <span class="field-error" id="err-m-nombre-generico" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="m-marca">Marca comercial</label>
+          <input type="text" id="m-marca" name="marcaComercial" class="form-input"
+                 placeholder="Opcional. Ej.: Glucophage, Diovan…" autocomplete="off">
+        </div>
+      </fieldset>
+
+      <!-- ── SECCIÓN 2: Presentación ── -->
+      <fieldset class="form-fieldset">
+        <legend class="form-legend">Presentación</legend>
+
+        <div class="form-row">
+          <div class="form-group form-group-grow">
+            <label class="form-label" for="m-concentracion-valor">
+              Concentración <span class="required-indicator">*</span>
+            </label>
+            <input type="number" id="m-concentracion-valor" name="concentracionValor"
+                   class="form-input" min="0" step="any" inputmode="decimal" placeholder="Valor">
+            <span class="field-error" id="err-m-concentracion-valor" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group form-group-fixed">
+            <label class="form-label" for="m-concentracion-unidad">
+              Unidad <span class="required-indicator">*</span>
+            </label>
+            <select id="m-concentracion-unidad" name="concentracionUnidad" class="form-select">
+              <option value="">Unidad…</option>
+            </select>
+            <span class="field-error" id="err-m-concentracion-unidad" role="alert" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div id="otra-unidad-group" class="form-group hidden">
+          <label class="form-label" for="m-concentracion-unidad-otra">
+            Especificá la unidad <span class="required-indicator">*</span>
+          </label>
+          <input type="text" id="m-concentracion-unidad-otra" name="concentracionUnidadOtra"
+                 class="form-input" placeholder="Escribí la unidad de concentración">
+          <span class="field-error" id="err-m-concentracion-unidad-otra" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="m-forma-farmaceutica">
+            Forma farmacéutica <span class="required-indicator">*</span>
+          </label>
+          <select id="m-forma-farmaceutica" name="formaFarmaceutica" class="form-select">
+            <option value="">Seleccioná una forma…</option>
+          </select>
+          <span class="field-error" id="err-m-forma-farmaceutica" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div id="otra-forma-group" class="form-group hidden">
+          <label class="form-label" for="m-forma-otra">
+            Especificá la forma farmacéutica <span class="required-indicator">*</span>
+          </label>
+          <input type="text" id="m-forma-otra" name="formaFarmaceuticaOtra" class="form-input"
+                 placeholder="Describila">
+          <span class="field-error" id="err-m-forma-otra" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="m-via">
+            Vía de administración <span class="required-indicator">*</span>
+          </label>
+          <select id="m-via" name="viaAdministracion" class="form-select">
+            <option value="">Seleccioná la vía…</option>
+          </select>
+          <span class="field-error" id="err-m-via" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div id="otra-via-group" class="form-group hidden">
+          <label class="form-label" for="m-via-otra">
+            Especificá la vía <span class="required-indicator">*</span>
+          </label>
+          <input type="text" id="m-via-otra" name="viaAdministracionOtra" class="form-input"
+                 placeholder="Describila">
+          <span class="field-error" id="err-m-via-otra" role="alert" aria-live="polite"></span>
+        </div>
+
+      </fieldset>
+
+      <!-- ── SECCIÓN 3: Posología ── -->
+      <fieldset class="form-fieldset">
+        <legend class="form-legend">Posología</legend>
+
+        <div class="form-group">
+          <label class="form-label" for="m-dosis-por-toma">
+            Cantidad por toma <span class="required-indicator">*</span>
+          </label>
+          <input type="number" id="m-dosis-por-toma" name="dosisPorToma" class="form-input"
+                 min="0" step="any" inputmode="decimal" placeholder="Ej.: 1, 2, 0.5">
+          <span class="field-helper">Cuántas unidades tomás por vez (comprimidos, mL, gotas…)</span>
+          <span class="field-error" id="err-m-dosis-por-toma" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="m-frecuencia-tipo">
+            Frecuencia de administración <span class="required-indicator">*</span>
+          </label>
+          <select id="m-frecuencia-tipo" name="frecuenciaTipo" class="form-select">
+            <option value="">Seleccioná la frecuencia…</option>
+            <option value="tomas_dia">N veces por día</option>
+            <option value="cada_horas">Cada N horas</option>
+            <option value="dias_semana">Días específicos de la semana</option>
+            <option value="semanal">Una vez por semana</option>
+            <option value="mensual">Una vez por mes</option>
+            <option value="segun_necesidad">Según necesidad</option>
+            <option value="personalizado">Esquema personalizado</option>
+          </select>
+          <span class="field-error" id="err-m-frecuencia-tipo" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Detalles dinámicos de frecuencia -->
+        <div id="frecuencia-details-container">
+
+          <div id="freq-tomas-dia" class="frecuencia-detail hidden">
+            <label class="form-label" for="m-tomas-por-dia">
+              Veces por día <span class="required-indicator">*</span>
+            </label>
+            <input type="number" id="m-tomas-por-dia" name="tomasPorDia" class="form-input"
+                   min="1" step="1" inputmode="numeric" placeholder="Ej.: 1, 2, 3">
+            <span class="field-error" id="err-m-tomas-por-dia" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div id="freq-cada-horas" class="frecuencia-detail hidden">
+            <label class="form-label" for="m-cada-horas">
+              Cada cuántas horas <span class="required-indicator">*</span>
+            </label>
+            <input type="number" id="m-cada-horas" name="cadaCuantasHoras" class="form-input"
+                   min="1" max="72" step="1" inputmode="numeric" placeholder="Ej.: 8, 12, 24">
+            <span class="field-error" id="err-m-cada-horas" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div id="freq-dias-semana" class="frecuencia-detail hidden">
+            <fieldset class="form-fieldset-inner">
+              <legend class="form-label">
+                Días de la semana <span class="required-indicator">*</span>
+              </legend>
+              <div class="days-grid" role="group" aria-label="Días de la semana">
+                <label class="day-label"><input type="checkbox" name="diasSemana" value="1" class="day-checkbox">Lun</label>
+                <label class="day-label"><input type="checkbox" name="diasSemana" value="2" class="day-checkbox">Mar</label>
+                <label class="day-label"><input type="checkbox" name="diasSemana" value="3" class="day-checkbox">Mié</label>
+                <label class="day-label"><input type="checkbox" name="diasSemana" value="4" class="day-checkbox">Jue</label>
+                <label class="day-label"><input type="checkbox" name="diasSemana" value="5" class="day-checkbox">Vie</label>
+                <label class="day-label"><input type="checkbox" name="diasSemana" value="6" class="day-checkbox">Sáb</label>
+                <label class="day-label"><input type="checkbox" name="diasSemana" value="0" class="day-checkbox">Dom</label>
+              </div>
+              <span class="field-error" id="err-m-dias-semana" role="alert" aria-live="polite"></span>
+            </fieldset>
+          </div>
+
+          <div id="freq-personalizado" class="frecuencia-detail hidden">
+            <label class="form-label" for="m-esquema-personalizado">
+              Describí el esquema <span class="required-indicator">*</span>
+            </label>
+            <textarea id="m-esquema-personalizado" name="esquemaPersonalizado"
+                      class="form-textarea" rows="3"
+                      placeholder="Ej.: una semana sí y una no, o 2 comprimidos el lunes y 1 el resto de los días…"></textarea>
+            <span class="field-error" id="err-m-esquema-personalizado" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div id="freq-segun-necesidad-msg" class="hidden">
+            <div class="info-box" role="note">
+              <span aria-hidden="true">ℹ</span>
+              <span>Para medicamentos de uso según necesidad no es posible estimar la duración del stock. Podés registrarlo igualmente.</span>
+            </div>
+          </div>
+
+        </div>
+      </fieldset>
+
+      <!-- ── SECCIÓN 4: Stock y envase ── -->
+      <fieldset class="form-fieldset">
+        <legend class="form-legend">Stock y envase</legend>
+
+        <div class="form-row">
+          <div class="form-group form-group-grow">
+            <label class="form-label" for="m-cantidad-envase">
+              Unidades por envase <span class="required-indicator">*</span>
+            </label>
+            <input type="number" id="m-cantidad-envase" name="cantidadPorEnvase" class="form-input"
+                   min="1" step="1" inputmode="numeric" placeholder="Ej.: 30, 60">
+            <span class="field-error" id="err-m-cantidad-envase" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group form-group-fixed">
+            <label class="form-label" for="m-envases-solicitados">
+              Envases a pedir <span class="required-indicator">*</span>
+            </label>
+            <input type="number" id="m-envases-solicitados" name="envaseSolicitados" class="form-input"
+                   min="1" step="1" inputmode="numeric" placeholder="Ej.: 2">
+            <span class="field-error" id="err-m-envases-solicitados" role="alert" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="m-cantidad-disponible">
+            Cantidad disponible ahora <span class="required-indicator">*</span>
+          </label>
+          <input type="number" id="m-cantidad-disponible" name="cantidadDisponible" class="form-input"
+                 min="0" step="any" inputmode="decimal"
+                 placeholder="Cuántas unidades te quedan actualmente">
+          <span class="field-helper">Si no sabés la cantidad exacta, ingresá un valor aproximado.</span>
+          <span class="field-error" id="err-m-cantidad-disponible" role="alert" aria-live="polite"></span>
+
+          <label class="checkbox-label" for="m-cantidad-aproximada" style="margin-top:8px">
+            <input type="checkbox" id="m-cantidad-aproximada" name="cantidadDisponibleEsAproximada"
+                   class="form-checkbox">
+            <span>La cantidad ingresada es aproximada</span>
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="m-fecha-inicio-envase">Fecha de inicio del envase actual</label>
+          <input type="date" id="m-fecha-inicio-envase" name="fechaInicioEnvase" class="form-input">
+          <span class="field-helper">Opcional. Si no la recordás, podés dejarlo en blanco.</span>
+        </div>
+
+      </fieldset>
+
+      <!-- ── SECCIÓN 5: Observaciones ── -->
+      <fieldset class="form-fieldset">
+        <legend class="form-legend">Observaciones</legend>
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label" for="m-observaciones">Información adicional</label>
+          <textarea id="m-observaciones" name="observaciones" class="form-textarea" rows="2"
+                    placeholder="Información relevante sobre este medicamento (opcional)"></textarea>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-primary btn-full" id="btn-save-med">
+          Guardar medicamento
+        </button>
+        <button type="button" class="btn-ghost btn-full" id="btn-cancel-med">
+          Cancelar
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     MODALES
+============================================================ -->
+
+<!-- Modal: Consentimiento de guardado -->
+<div id="modal-consent-storage" class="modal hidden"
+     role="dialog" aria-modal="true" aria-labelledby="mcs-title">
+  <div class="modal-backdrop" id="mcs-backdrop"></div>
+  <div class="modal-box">
+    <div class="modal-icon" aria-hidden="true">🔒</div>
+    <h2 class="modal-title" id="mcs-title">¿Guardar en este dispositivo?</h2>
+    <p class="modal-text">
+      La información se guardará únicamente en este dispositivo.
+      CIAMA no recibirá los datos hasta que decidas enviar una solicitud.
+    </p>
+    <p class="modal-text modal-warning">
+      ⚠ No utilices esta función en un dispositivo compartido si querés preservar tu privacidad.
+    </p>
+    <div class="modal-actions">
+      <button class="btn-primary btn-full" id="modal-consent-accept">Guardar en este dispositivo</button>
+      <button class="btn-ghost btn-full" id="modal-consent-decline">Continuar sin guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Confirmar borrado de todos los datos -->
+<div id="modal-confirm-delete-all" class="modal hidden"
+     role="dialog" aria-modal="true" aria-labelledby="mcda-title">
+  <div class="modal-backdrop" id="mcda-backdrop"></div>
+  <div class="modal-box">
+    <div class="modal-icon" aria-hidden="true">⚠️</div>
+    <h2 class="modal-title" id="mcda-title">Borrar todos los datos</h2>
+    <p class="modal-text">
+      Esta acción eliminará permanentemente toda la información guardada en este dispositivo:
+      tus datos personales, tu tratamiento y la configuración de la aplicación.
+    </p>
+    <p class="modal-text modal-warning">Esta acción no puede deshacerse.</p>
+    <div class="modal-actions">
+      <button class="btn-danger btn-full" id="modal-delete-all-confirm">Sí, borrar todo</button>
+      <button class="btn-ghost btn-full" id="modal-delete-all-cancel">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Confirmar borrado de un medicamento -->
+<div id="modal-confirm-delete-med" class="modal hidden"
+     role="dialog" aria-modal="true" aria-labelledby="mcdm-title">
+  <div class="modal-backdrop" id="mcdm-backdrop"></div>
+  <div class="modal-box">
+    <div class="modal-icon" aria-hidden="true">🗑</div>
+    <h2 class="modal-title" id="mcdm-title">Eliminar medicamento</h2>
+    <p class="modal-text" id="mcdm-med-name" style="font-weight:600;color:var(--text)"></p>
+    <p class="modal-text">¿Confirmás que querés eliminarlo de tu tratamiento habitual?</p>
+    <div class="modal-actions">
+      <button class="btn-danger btn-full" id="modal-delete-med-confirm">Sí, eliminar</button>
+      <button class="btn-ghost btn-full" id="modal-delete-med-cancel">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     OVERLAY: FLUJO DE SOLICITUD DE RECETA (5 pasos)
+============================================================ -->
+<div id="solicitud-overlay" class="screen-overlay hidden"
+     role="dialog" aria-modal="true" aria-labelledby="solicitud-overlay-title"
+     aria-hidden="true">
+
+  <!-- Cabecera con: ← Volver | Indicador de paso | ✕ Cerrar -->
+  <div class="overlay-header solicitud-header">
+    <button class="btn-back" id="sol-btn-back" aria-label="Volver al paso anterior"
+            style="visibility:hidden">←</button>
+    <span class="sol-step-label" id="solicitud-step-label" aria-live="polite">Paso 1 de 5</span>
+    <button class="btn-icon-close" id="sol-btn-close" aria-label="Cancelar solicitud">✕</button>
+  </div>
+
+  <!-- Barra de progreso -->
+  <div class="solicitud-progress" aria-hidden="true">
+    <div class="sol-progress-bar">
+      <div class="sol-progress-fill" id="sol-progress-fill" style="width:0%"></div>
+    </div>
+    <div class="sol-dots">
+      <span class="sol-dot sol-dot-active" data-step="1"></span>
+      <span class="sol-dot" data-step="2"></span>
+      <span class="sol-dot" data-step="3"></span>
+      <span class="sol-dot" data-step="4"></span>
+      <span class="sol-dot" data-step="5"></span>
+    </div>
+  </div>
+
+  <!-- Contenido dinámico (JS rellena según el paso activo) -->
+  <div class="overlay-content sol-main-content" id="solicitud-content" role="region">
+    <!-- Renderizado por SolicitudFlow -->
+  </div>
+
+  <!-- Footer de navegación fijo en la base -->
+  <div class="solicitud-footer" id="solicitud-footer">
+    <button class="btn-ghost sol-nav-btn" id="sol-btn-prev" style="display:none">← Volver</button>
+    <button class="btn-primary sol-nav-btn" id="sol-btn-next">Siguiente →</button>
+  </div>
+
+</div>
+
+
+<!-- Toast -->
+<div id="toast" class="toast hidden"
+     role="status" aria-live="polite" aria-atomic="true"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
